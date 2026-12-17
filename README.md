@@ -1,8 +1,8 @@
 # The Cat's One-Line Resignation Letter
 
-[![GitHub license](https://img.shields.io/github/license/kampungamanah/cat-resignation-b24)](https://github.com/kampungamanah/cat-resignation-b24/blob/main/LICENSE)
-[![GitHub last commit](https://img.shields.io/github/last-commit/kampungamanah/cat-resignation-b24)](https://github.com/kampungamanah/cat-resignation-b24/commits/main)
-[![GitHub repo size](https://img.shields.io/github/repo-size/kampungamanah/cat-resignation-b24)](https://github.com/kampungamanah/cat-resignation-b24)
+[![make.fun](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/kampungamanah/cat-resignation-b24/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/kampungamanah/cat-resignation-b24/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
 
 Entry for the make.fun bounty [The Cat's One-Line Resignation Letter](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28): a single line of at most 25 words in which a house cat formally resigns from its job of living with its human — the coolly polite note left on the kitchen counter, judged on how funny, how relatable, and how original it is.
 
